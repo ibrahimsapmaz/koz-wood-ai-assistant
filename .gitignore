@@ -1,0 +1,11 @@
+# Python sanal ortam klasörü
+venv/
+env/
+
+# Veritabanı (Bunu arkadaşın kendi bilgisayarında oluşturacak)
+kozwood_knowledge.db
+
+# Ön bellek ve sistem dosyaları
+__pycache__/
+*.pyc
+.DS_Store
